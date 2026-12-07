@@ -1,0 +1,21 @@
+# Python-Cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtuelle Umgebungen
+.venv/
+venv/
+
+# Echte persönliche Linsen gehören nie ins Repository.
+# Beispieldateien enden auf .lens.example und bleiben erhalten.
+*.lens
+
+# Private Arbeitsnotizen
+Codex/
+
+# Betriebssystem / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

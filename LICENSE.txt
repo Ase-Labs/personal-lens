@@ -1,0 +1,35 @@
+Personal Lens – Non-Commercial License
+======================================
+
+Copyright (c) 2026 AHMET Ase
+Contact: ase-a@web.de
+
+1. GEWÄHRUNG
+   Hiermit wird jeder natürlichen Person das nicht-ausschließliche,
+   widerrufliche, weltweite Recht eingeräumt, diese Software und die
+   zugehörige Dokumentation (das "Werk") zu nutzen, zu kopieren, zu
+   verändern und für **ausschließlich nicht-kommerzielle Zwecke** weiter-
+   zugeben.
+
+2. NICHT-KOMMERZIELL
+   Eine Nutzung gilt als "nicht-kommerziell", wenn sie nicht primär oder
+   nachgelagert dem Erwerb geldwerter Vorteile dient. Verboten sind ohne
+   gesonderte schriftliche Erlaubnis des Urhebers insbesondere:
+     - Verkauf, Vermietung oder Verleih des Werks (auch in veränderter Form),
+     - Einbettung in kommerzielle Produkte oder Dienstleistungen,
+     - Verwendung in werbefinanzierten Plattformen,
+     - jede Verwertung, die dem Urheber wirtschaftlichen Schaden zufügen
+       könnte.
+
+3. NAMENSNENNUNG
+   Jede Weitergabe, ob in unveränderter oder veränderter Form, muss diesen
+   Lizenztext und den Hinweis "Copyright (c) 2026 AHMET Ase" enthalten.
+
+4. KEINE GEWÄHRLEISTUNG
+   Das Werk wird "wie besehen" bereitgestellt, ohne irgendeine Garantie –
+   ausdrücklich oder stillschweigend. Der Urheber haftet nicht für
+   Schäden, die aus der Nutzung oder Nicht-Nutzung des Werks entstehen.
+
+5. KOMMERZIELLE LIZENZ
+   Eine kommerzielle Nutzung erfordert eine separate, schriftliche
+   Vereinbarung mit dem Urheber. Anfragen bitte an ase-a@web.de.

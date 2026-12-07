@@ -1,0 +1,12 @@
+# Personal Lens kommt mit Null externen Abhängigkeiten aus.
+# Es verwendet ausschließlich die Python-Standardbibliothek:
+#   - re, math, json, time, os, sys, argparse, tempfile, threading
+#
+# Diese Datei existiert, damit übliche Tooling-Pfade (Docker, CI, IDE)
+# nicht ins Leere greifen. Es gibt nichts zu installieren.
+#
+# Für die optionale Maestro-Integration (app.py mit --backend maestro)
+# wird zusätzlich benötigt:
+#   - numpy (kommt mit maestro_unified_client.py)
+#
+# Diese Abhängigkeit ist NICHT Teil der Linse selbst.
